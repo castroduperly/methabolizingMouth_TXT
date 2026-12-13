@@ -1,0 +1,57 @@
+This is an AI translated version of the original file which was written in Spanish. Just for application purposes.
+
+`Methabolizing an Overloaded Mouth`
+
+Published text in II Colloquium on Media An-Archeology
+
+2026
+
+One summer in Chicago, I heard the most terrifying sound, and it took me more than twenty minutes to figure out what it was and where it was coming from. It repeated every so often, lasting only a few seconds each time. It was so loud that the windows in my apartment vibrated, and its frequencies were so low that my stomach trembled too.
+
+When I looked out the window, I couldn’t see what was causing the sound, but I felt it was coming from above. And suddenly, I panicked. The war in Ukraine had just begun, and living in the United States—a country with so many problems—made me think missiles were falling from the sky. Then I got WhatsApp messages from my friends telling me they were the Blue Angels jets rehearsing for a show they were going to put on a few days later.
+
+I’ve never been close to war, but the sound of those planes triggered something in my body: a memory that perhaps doesn’t even belong to me. Not being able to recognize where the sound comes from, or what or who is generating it, can create acousmatic anxiety in the listener. And there I was, looking up, trying to discover the source of that sound, but the Blue Angels were traveling faster than my ears could perceive: the planes streaked across the sky, and a few seconds later, the delayed sound could be heard.
+
+In the film Memory, Apichatpong explores trauma through sound. Jessica, the main character, comes to Colombia and, after picking up with her hands a perforated skull being studied by scientists, begins to hear a sound that apparently only she can perceive. The film is about her quest to find the source of that sonic boom; there are some objects and materials that can retain certain frequencies for years, like a kind of ancient, analog voice recorder.
+
+At a conference, the director spoke briefly about his research for Memoria, and in his slides he showed some images that resonated deeply with what I felt that day with the Blue Angels. They were cartoons illustrating the similarity between the sound of drums and the sound of guns: ratatata!; bang!; blam!
+
+Having been born and having lived most of my life in Colombia means that my body has developed within a very specific context—one that, while privileged in that I have not been physically harmed by war, is nonetheless a body that has been marked by intergenerational trauma. Traumas—such as genocides and massacres—are inherited and alter the genes of our bodies. Just as sound frequencies can be archived in objects for hundreds of years, trauma is also recorded and stored by bodies, even if they did not suffer it directly.
+
+Hearing the sound of the Blue Angels opened up two temporalities within me: a past that stems from memory and collective grief; and a future that projected me toward the sound of a looming crisis. And I wonder: how can a human voice embody and articulate that which transcends space and time?
+
+When it comes to expressing very intense emotional processes, words like “the inconceivable” or “the unimaginable” are used to make sense of what has none; of an event that transcends spoken language, transcends the archive, and transcends Western rationality. There is a problem of translation—a void that cannot be filled with words. In the face of trauma, language fractures and gives way to a profound sonic space.
+
+The letter H originates from the Phoenician alphabet and was written with the symbol hēt (𐤇), which, beyond being a consonantal sound, visually represented a fence, a boundary, a threshold. The H has been the symbol for the sound characterized by linguists as a pure aspiration. Classical Greek understood this phoneme as an initial aspiration, and later, in the Hellenic alphabet, the letter H was described as a spirit—(to be exact, “a harsh breath,” spiritus asper)—¹. One could therefore understand the letter H as the symbol of breath within language that demarcates a liminal space. It is perhaps a symbol that can occupy that fissure between traumas and languages that seek meaning.
+
+The woman’s voice has generally been the voice charged with expressing pain. Many Western myths feature vocal creatures that embody a female body. Among them is the story of Echo, a talkative nymph who had complete mastery of language. After being condemned by Hera, she loses the ability to speak and is doomed to repeat the words and sounds of others. Echo not only loses her language but, following an ill-fated encounter with Narcissus, loses her body as well. Grief dissolves her body and transforms her bones into stone. Disembodied, Echo becomes the sound that the mountains echo back. She no longer has a mouth, throat, or saliva, and is transformed into a mineralization of the voice: “Echo remains as pure voice, vocal resonance, without discourse.”²
+
+The voice has the quality of being a part of the human body that can separate itself from the flesh, travel through the air, and occupy other spaces. Voices transmitted through other devices—such as voice recorders, radios, or WhatsApp—can be preserved over time. On my cell phone, I keep fragments of invisible bodies.
+
+After being in a long-distance relationship, my sensitivity toward my devices changed. We communicated, for the most part, through voice notes. I began to take better care of my cell phone, because if I dropped it, I could lose not only communication with him but also parts of his body that now belonged to me. And I began to wonder if I was starting to develop an emotional bond with my cell phone: a device that had become a metaphor for that absent body.
+
+Our relationship with our bodies is often very problematic: generally, we only become aware of them when something stops working—I’m not aware that I have a knee until my knee starts to hurt. Our corporeality is shaped within a system that dictates how to be, what to do, and what to expect from our bodies. Under a binary and heteronormative structure, some bodies are deemed more valid than others. Attempting to recognize ourselves as bodies will always be conflicted and problematic if we try to do so within that framework.
+
+From a structural perspective, if I repeat actions such as dressing and walking in a certain way, society validates me as a woman. Thus, I begin to embody a specific corporeality, generally aligned with heteronormative binary parameters. Judith Butler asserts that bodies are in a state of constant performativity; being a body implies a performative act that emerges from and is reinforced by the system itself.
+
+Building on Butler’s thinking, in Glitch Feminism, Legacy Russell argues that we are not born as a body, but rather come to be a body. We are bodies multiple, mutable, flexible, and contradictory. Corporeality is a continuous process of becoming and transformation. The brain, like the body, is a plastic organ, designed to adapt, mutate, and change.
+
+This multiplicity inherent in the body as it comes into being occurs within a context, within a cultural corporeality, and always in relation to others—human or non-human. This process of becoming is linked to time, memory, and the future, projecting itself as an infinite process of transformation. We are bodies traversed and modified by geotraumas from other spaces and times. A body that embodies this transformation is a body that steps outside the binary structures of the system. It is a glitch in the performance.
+
+A glitch is commonly understood as an error generated by software or hardware. However, for Russell, the glitch confronts us with a fork in the road of possibilities. When an error occurs, a fissure also appears, opening the possibility for a multiplicity of potential outcomes.
+
+Technology has the capacity to augment reality and allows us to define ourselves on our own terms. This is not to claim that technology represents a universal solution; on the contrary, technology replicates the structures of the system. However, it enables the occupation and exploration of new spaces, opening up other possibilities and ways of inhabiting and experiencing a body in constant transformation.
+
+Now, we must begin to stop separating our flesh-and-blood existence from our digital existence. The online body is not a body distinct from the offline one. This dichotomy creates the impression that we are two different people, as if these two facets of our identity were completely isolated from one another. For Russell, using the term AFK (Away From Keyboard) instead of offline stretches our body across these two spaces, suggesting that our presence and behavior in the virtual world do not end when we step away from the computer. On the contrary, the AFK state invites us to consider how our body that inhabits the Internet is an extension of our body off-screen, thereby complicating and reinforcing the idea that digital identity and real-life existence are interconnected and interrelated.
+
+The urgency lies in recognizing that the relationship between human beings and technology goes beyond transactional interactions. When we think about technology, we generally do so in relation to a purpose linked to commodification. However, if we reflect on technology “with,” the possibility of a different kind of relationship opens up. By considering technology as an extension of myself—rather than viewing it as a resource—my relationship with my body and my devices is transformed. Understanding technology with suggests a process of intra-action and intertwining between the human body and technology, where both influence and co-create one another.
+
+These new skins we create in virtual worlds expand our corporeality, even when we are away from the keyboard. “Technology with” allows us to be elastic and multifaceted. The digital realm facilitates the creation of impossible anatomies, as well as the exploration of other behaviors and forms of performance. We are not born with a fixed bodily identity; rather, we come to be a body through a continuous process of creating new skins. In this sense, and in line with Russell’s assertions, the glitch in the body becomes an affirmation of the right to be contradictory, blurred, mobile, and abstract.
+
+Our digital realities resonate in our AFK existence. Bridges and rhizomes are formed that allow us to grapple with those things that transcend space and time. Technology can enable us to process trauma in ways that written and spoken language cannot encompass.
+
+In this context, our digital identities and our AFK experiences become bridges that allow us to grapple with trauma in ways that traditional Western language cannot encompass. By integrating technology into our corporeality, we not only navigate the complexities of geo-trauma but also foster a more complex and nuanced understanding of the human experience that transcends the limits of speech and the archive.
+
+Breathing is a quality inherent to living beings and intrinsic to language. They say that if you can speak, it is because you can breathe—does this mean that our technology also breathes with us? Let us remember that the letter H in language represents a resistance to the vocalization of the logos, and that it has been defined as the breath within words. The letter H is a voiced phoneme that, like the glitch, demarcates a liminal space for metabolizing that which exceeds space and time.
+
+Juliana Castro Duperly
